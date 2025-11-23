@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/kigo0915/Desktop/mlflow/mlruns/0/models/m-179865cae8454dfb8366ff4216adc648/artifacts
+creation_timestamp: 1763882682696
+experiment_id: '0'
+last_updated_timestamp: 1763882687210
+model_id: m-179865cae8454dfb8366ff4216adc648
+model_type: null
+name: model
+source_run_id: 608138c51c154d7789802e7d2ee5846a
+status: 2
+status_message: null

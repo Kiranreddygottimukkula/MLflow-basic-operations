@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/kigo0915/Desktop/mlflow/mlruns/0/608138c51c154d7789802e7d2ee5846a/artifacts
+end_time: 1763882687218
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 608138c51c154d7789802e7d2ee5846a
+run_name: abrasive-cow-389
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763882682554
+status: 3
+tags: []
+user_id: kigo0915

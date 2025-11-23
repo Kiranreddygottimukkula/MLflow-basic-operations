@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/kigo0915/Desktop/mlflow/mlruns/0/a421440ad40948f281d8a36a6c49c15b/artifacts
+end_time: 1763882256622
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a421440ad40948f281d8a36a6c49c15b
+run_name: bittersweet-gull-798
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763882252027
+status: 3
+tags: []
+user_id: kigo0915

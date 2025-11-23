@@ -1,0 +1,45 @@
+1.Download and install anaconda
+https://www.anaconda.com/download 
+
+2. run below to create project:
+conda create -n mlproj python=3.13 -y
+
+if you face  any issue run  below.
+    conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
+    conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
+    conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/msys2
+
+
+conda create -n mlproj python=3.13 -y  --- You will get below  output: 
+----------------------------------------------------------------
+done
+Preparing transaction: done
+Verifying transaction: done
+Executing transaction: done
+#
+# To activate this environment, use
+#
+#     $ conda activate mlproj
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+-------------------------------------------------
+
+Then run below:
+
+conda activate mlproj
+
+if  you face this error : CondaError: Run 'conda init' before 'conda activate'
+Run 'conda init'
+
+from GITBASH:
+ echo ". /c/Users/$USERNAME/AppData/Local/miniconda3/etc/profile.d/conda.sh" >> ~/.bashrc
+ source ~/.bashrc
+export PATH="/c/Users/$USERNAME/AppData/Local/miniconda3/condabin:$PATH"
+
+
+Run  :  conda activate mlproj
+
+
+pip install -r requirements.txt ---  it will take  some time: 
